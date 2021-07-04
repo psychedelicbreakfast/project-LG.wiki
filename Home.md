@@ -25,6 +25,6 @@ $ bash backend/web-back/sh/migrate.sh rollback
 ## アクセスページ
 |page|url|
 |:---|:---|
-|Django 管理サイト|http://localhost:8080/admin|
-|pgAdmin 4|http://localhost:5431|
-|サンプルページ|http://localhost|
+|Django 管理サイト|http://localhost:8080/admin/|
+|pgAdmin 4|http://localhost:5431/|
+|サンプルページ|http://localhost/|
